@@ -1,0 +1,1 @@
+glgate_g1best_env.json all: n=278 mrr=0.9003 top1=0.827 | pos: n=235 mrr=0.8983 top1=0.826 | dual: n=43 mrr=0.9109 top1=0.837 | neg: n=0 mrr=None top1=None

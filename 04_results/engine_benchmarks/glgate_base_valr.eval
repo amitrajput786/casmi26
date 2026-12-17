@@ -1,0 +1,1 @@
+glgate_base_valr.json all: n=215 mrr=0.5457 top1=0.372 | pos: n=94 mrr=0.6245 top1=0.468 | dual: n=121 mrr=0.4845 top1=0.298 | neg: n=0 mrr=None top1=None

@@ -1,0 +1,17 @@
+[council5] v5-gated rank-1 changed on 3 lists (Q=0.2, cap 60) | stats {'engine_blind': 34}
+R p3_glt2 Q=0.20 M=0.5 K=3: lists 214 agree 7 fired  3  rescues  2  damages  0  net +2  err None
+[council5] v5-gated rank-1 changed on 3 lists (Q=0.3, cap 60) | stats {'engine_blind': 34}
+R p3_glt2 Q=0.30 M=0.5 K=3: lists 214 agree 7 fired  3  rescues  2  damages  0  net +2  err None
+[council5] v5-gated rank-1 changed on 3 lists (Q=0.4, cap 60) | stats {'engine_blind': 34}
+R p3_glt2 Q=0.40 M=0.5 K=3: lists 214 agree 7 fired  3  rescues  2  damages  0  net +2  err None
+[council5] v5-gated rank-1 changed on 4 lists (Q=0.5, cap 60) | stats {'engine_blind': 34}
+R p3_glt2 Q=0.50 M=0.5 K=3: lists 214 agree 7 fired  4  rescues  2  damages  1  net +1  err None
+[council5] v5-gated rank-1 changed on 25 lists (Q=0.2, cap 60) | stats {'engine_blind': 60}
+C p3_glt2 Q=0.20 M=0.5 K=3: lists 219 agree 28 fired 25  rescues  8  damages  0  net +8  err None
+[council5] v5-gated rank-1 changed on 26 lists (Q=0.3, cap 60) | stats {'engine_blind': 60}
+C p3_glt2 Q=0.30 M=0.5 K=3: lists 219 agree 28 fired 26  rescues  8  damages  0  net +8  err None
+[council5] v5-gated rank-1 changed on 26 lists (Q=0.4, cap 60) | stats {'engine_blind': 60}
+C p3_glt2 Q=0.40 M=0.5 K=3: lists 219 agree 28 fired 26  rescues  8  damages  0  net +8  err None
+[council5] v5-gated rank-1 changed on 26 lists (Q=0.5, cap 60) | stats {'engine_blind': 60}
+C p3_glt2 Q=0.50 M=0.5 K=3: lists 219 agree 28 fired 26  rescues  8  damages  0  net +8  err None
+TEST_V5_DONE

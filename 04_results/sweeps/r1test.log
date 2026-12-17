@@ -1,0 +1,7 @@
+== C
+[moonshot-B] analog inserted on 132 lists (rank 1: 49) | {"rerun": true, "start_h": 0.0, "D": 0.0, "R1": 0.5, "mols_with_analogs": 256, "jobs": 255, "gl_budget_s": 480.0, "gl_pkg": "/tmp/kin_5r8gfcpr/casmi26-glacier", "gl_scored": 204, "status": "applied", "in
+VAL-C MRR 0.4898 -> 0.4997 (delta +0.0098) | better 10 worse 31 | rank-1 changed on 49
+== B3
+[moonshot-B] analog inserted on 85 lists (rank 1: 40) | {"rerun": true, "start_h": 0.0, "D": 0.0, "R1": 0.5, "mols_with_analogs": 225, "jobs": 225, "gl_budget_s": 480.0, "gl_pkg": "/tmp/kin__arc6bew/casmi26-glacier", "gl_scored": 197, "status": "applied", "ins
+VAL-B3 MRR 0.3851 -> 0.3960 (delta +0.0109) | better 6 worse 21 | rank-1 changed on 40
+R1TEST_DONE

@@ -1,0 +1,1 @@
+hardgate_base.json all: n=276 mrr=0.5797 top1=0.337 | pos: n=233 mrr=0.58 top1=0.339 | dual: n=43 mrr=0.5783 top1=0.326 | neg: n=0 mrr=None top1=None

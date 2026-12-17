@@ -1,0 +1,1 @@
+gate_a4B_valr.json all: n=233 mrr=0.5124 top1=0.365 | pos: n=94 mrr=0.5451 top1=0.383 | dual: n=126 mrr=0.5193 top1=0.381 | neg: n=13 mrr=0.2086 top1=0.077

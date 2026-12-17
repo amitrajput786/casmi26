@@ -1,0 +1,1 @@
+hardgate_iceB.json all: n=298 mrr=0.5335 top1=0.292 | pos: n=233 mrr=0.5323 top1=0.288 | dual: n=43 mrr=0.5589 top1=0.349 | neg: n=22 mrr=0.4958 top1=0.227

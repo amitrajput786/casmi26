@@ -1,0 +1,1 @@
+gate_icet3600_env.json all: n=300 mrr=0.8621 top1=0.77 | pos: n=235 mrr=0.868 top1=0.779 | dual: n=43 mrr=0.8585 top1=0.744 | neg: n=22 mrr=0.8049 top1=0.727

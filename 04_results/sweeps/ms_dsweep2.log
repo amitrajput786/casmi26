@@ -1,0 +1,13 @@
+== test_moonshot_b_B3 D=0.1
+VAL-B3 MRR 0.3851 -> 0.3978 (delta +0.0126) | better 7 worse 14 | rank-1 unchanged: True
+== test_moonshot_b D=0.1
+VAL-C MRR 0.4898 -> 0.4974 (delta +0.0076) | better 7 worse 13 | rank-1 unchanged: True
+== test_moonshot_b_B3 D=0.0
+VAL-B3 MRR 0.3851 -> 0.4003 (delta +0.0151) | better 9 worse 18 | rank-1 unchanged: True
+== test_moonshot_b D=0.0
+VAL-C MRR 0.4898 -> 0.4968 (delta +0.0070) | better 7 worse 19 | rank-1 unchanged: True
+== test_moonshot_b_B3 D=-0.25
+VAL-B3 MRR 0.3851 -> 0.3985 (delta +0.0133) | better 9 worse 23 | rank-1 unchanged: True
+== test_moonshot_b D=-0.25
+VAL-C MRR 0.4898 -> 0.4946 (delta +0.0048) | better 7 worse 25 | rank-1 unchanged: True
+DSWEEP2_DONE

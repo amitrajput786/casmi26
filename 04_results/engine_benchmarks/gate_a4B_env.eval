@@ -1,0 +1,1 @@
+gate_a4B_env.json all: n=300 mrr=0.8735 top1=0.787 | pos: n=235 mrr=0.8791 top1=0.796 | dual: n=43 mrr=0.8663 top1=0.767 | neg: n=22 mrr=0.8285 top1=0.727

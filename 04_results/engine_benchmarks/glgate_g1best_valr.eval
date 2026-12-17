@@ -1,0 +1,1 @@
+glgate_g1best_valr.json all: n=215 mrr=0.5382 top1=0.377 | pos: n=94 mrr=0.588 top1=0.426 | dual: n=121 mrr=0.4995 top1=0.339 | neg: n=0 mrr=None top1=None

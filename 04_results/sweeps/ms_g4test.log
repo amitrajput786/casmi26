@@ -1,0 +1,9 @@
+== test_moonshot_b_B3 base-GL D=0.1
+[moonshot-B] analog inserted at rank 2 on 72 lists | {"rerun": true, "start_h": 0.0, "D": 0.1, "mols_with_analogs": 225, "jobs": 225, "gl_budget_s": 480.0, "gl_pkg": "/tmp/kin_bbg7s02b/casmi26-glacier", "gl_scored": 197, "status": "applied", "inserted": 72, "s
+{'rerun': True, 'start_h': 0.0, 'D': 0.1, 'mols_with_analogs': 225, 'jobs': 225, 'gl_budget_s': 480.0, 'gl_pkg': '/tmp/kin_bbg7s02b/casmi26-glacier', 'gl_scored': 197, 'status': 'applied', 'inserted': 72, 'seconds': 383.1}
+VAL-B3 MRR 0.3851 -> 0.3930 (delta +0.0079) | better 5 worse 13 | rank-1 unchanged: True
+== test_moonshot_b base-GL D=0.1
+[moonshot-B] analog inserted at rank 2 on 110 lists | {"rerun": true, "start_h": 0.0, "D": 0.1, "mols_with_analogs": 256, "jobs": 255, "gl_budget_s": 480.0, "gl_pkg": "/tmp/kin_3h7eb694/casmi26-glacier", "gl_scored": 204, "status": "applied", "inserted": 110, 
+{'rerun': True, 'start_h': 0.0, 'D': 0.1, 'mols_with_analogs': 256, 'jobs': 255, 'gl_budget_s': 480.0, 'gl_pkg': '/tmp/kin_3h7eb694/casmi26-glacier', 'gl_scored': 204, 'status': 'applied', 'inserted': 110, 'seconds': 378.1}
+VAL-C MRR 0.4898 -> 0.4978 (delta +0.0079) | better 8 worse 19 | rank-1 unchanged: True
+G4TEST_DONE

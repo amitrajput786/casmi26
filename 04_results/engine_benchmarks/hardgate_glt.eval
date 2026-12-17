@@ -1,0 +1,1 @@
+hardgate_glt.json all: n=276 mrr=0.5512 top1=0.308 | pos: n=233 mrr=0.5425 top1=0.3 | dual: n=43 mrr=0.5984 top1=0.349 | neg: n=0 mrr=None top1=None

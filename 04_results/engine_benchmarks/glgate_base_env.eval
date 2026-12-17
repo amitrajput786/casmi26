@@ -1,0 +1,1 @@
+glgate_base_env.json all: n=278 mrr=0.8509 top1=0.755 | pos: n=235 mrr=0.8545 top1=0.766 | dual: n=43 mrr=0.8314 top1=0.698 | neg: n=0 mrr=None top1=None

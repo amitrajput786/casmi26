@@ -1,0 +1,1 @@
+gate_a4D_valr.json all: n=215 mrr=0.5404 top1=0.381 | pos: n=94 mrr=0.5627 top1=0.404 | dual: n=121 mrr=0.5231 top1=0.364 | neg: n=0 mrr=None top1=None
